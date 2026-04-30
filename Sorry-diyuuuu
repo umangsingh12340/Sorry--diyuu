@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sorry Diyuuuu 💔</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  color: #333;
+  padding-top: 80px;
+}
+h1 { font-size: 40px; }
+p { font-size: 18px; width: 80%; margin: auto; }
+button {
+  margin: 15px;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.yes { background-color: #ff4d6d; color: white; }
+.no { background-color: #555; color: white; }
+</style>
+</head>
+
+<body>
+
+<h1>I’m Sorry Diyuuuu 💔</h1>
+
+<p>
+Hey Diyuuuu,<br><br>
+I know I messed up and I’m really sorry.<br>
+You mean everything to me and I hate seeing you upset because of me.<br><br>
+I promise I’ll do better and never hurt you like this again.<br><br>
+Please forgive me 🥺❤️
+</p>
+
+<button class="yes" onclick="alert('Yayyy 🥺❤️ I love you so much Diyuuuu!!')">
+Forgive Me ❤️
+</button>
+
+<button class="no" onclick="alert('Still angry? I’ll keep trying until you smile 😭❤️')">
+Still Angry 😡
+</button>
+
+</body>
+</html>
